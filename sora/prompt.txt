@@ -1,0 +1,14 @@
+Use case: social ad for law firm website hero
+Primary request: A cinematic legal-themed ad for Abrahamson & Uiterwyk without showing any people.
+Scene/background: Modern courthouse exterior at sunrise transitioning to a clean office desk with legal documents and a balanced scale of justice icon.
+Subject: Symbolic legal elements, city skyline, gavel, and the text treatment for firm branding.
+Action: beat 1 (0-4s) slow push toward courthouse columns; beat 2 (4-8s) smooth transition to desk with gavel and case file; beat 3 (8-12s) scale of justice glows subtly while text appears.
+Camera: 35mm lens look, stable cinematic dolly-in with gentle parallax.
+Lighting/mood: Confident, trustworthy, warm daylight with high contrast and clean highlights.
+Color palette: deep navy, muted gold, off-white, charcoal.
+Style/format: premium commercial style, realistic materials, no cartoon look.
+Timing/beats: clear transitions at 4s and 8s.
+Audio: soft cinematic underscore, no lyrics.
+Text (verbatim): "Abrahamson & Uiterwyk", "Injured? Let us fight for you.", "Call 1-800-531-5555"
+Constraints: no real people, no copyrighted music, text must remain readable, under-18-safe content only.
+Avoid: shaky camera, flicker, distorted text, extra logos.
